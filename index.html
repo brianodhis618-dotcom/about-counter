@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <style>
+    /* Reset and base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+
+      height: 1500px;
+      width: 100%;
+      
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Main container */
+    .about-container {
+      position: relative;
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8))  , url('pexels-cottonbro-9665360.jpg') center center/cover no-repeat;
+      
+      transform: translateX(100%);
+      
+      opacity: 0;
+      transition: transform 0.9s ease, opacity 0.9s ease;
+    }
+
+    /* Dark overlay for better readability */
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* About content */
+    .about-content {
+      position: relative;
+      z-index: 2;
+      color: #fff;
+      max-width: 700px;
+      margin: 0 auto;
+      top: 50%;
+      transform: translateY(-50%);
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .about-content h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .about-content p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      border: 2px solid #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 25px;
+      transition: background 0.3s ease, color 0.3s ease;
+      box-shadow:0 0 25px aqua;
+    }
+    img{
+      width: 600px;
+      height: 400px;
+      border-radius: 10px;
+      box-shadow:0 0 25px aqua;
+    }
+
+    .back-btn:hover {
+      background:aqua;
+      color: #000;
+    }
+
+    /* Slide-in when active */
+    .about-container.active {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="about-container" id="about">
+    <div class="overlay"></div>
+    <div class="about-content">
+      <h1>About us</h1>
+      <p>
+        Hi there! we are counter metals fabricators, and this is our about page.  
+        we are located at Bungoma town, Kenya. We make all kind of doors, windows ,gates beds 
+        our doors are of high qualities made of hard quality steel and are made with experts .we provides 
+        differents types of doors such as ; chacaplet doors , plain sheet doors and grill doors both with 
+        differents cartegories of styles and brands. In the sector of gates, we do not let our costomers down, 
+        we build gates, not just gates but stunning gates that our clients wants . the gates can also be chacaplates, 
+        plainsheets , moving gate with tire or any type of gates according to our clients needs. windows we provides: 
+        sliding windows, hinges windows and any other windows of all sizes that opuclients wants. in the sector 
+        of beds , we do not dissapoints , we make cool , well ,and comfortable beds that our clients always need.
+      </p>
+      <p>
+        Feel free to explore our work or get in touch to collaborate.
+      </p>
+      <h1>Location</h1>
+      <p>We are locted in Bungoma town , kenya just dowm oposite the stage 
+        . You are all welcome 
+        Let your home look good with counter metals fabricators</p>
+        <br><br>
+        <img src="520237444_1271646681416840_6659236903684681508_n.jpg">
+      <br><br>
+      <h1>WELCOME</h1>
+      <a href="file:///C:/Users/HP/Desktop/wrld/yobra/index.html" class="back-btn">← Back Home</a>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener("load", () => {
+      const about = document.getElementById("about");
+      setTimeout(() => {
+        about.classList.add("active");
+      }, 100);
+    });
+  </script>
+</body>
+</html>
